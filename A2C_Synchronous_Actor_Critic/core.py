@@ -1,5 +1,7 @@
 import numpy as np
 
+import utils.transport
+import utils.session
 def a2c_update(state, prob, reward, value, next_value):
     # A2C: Synchronous parallel updates
     # Advantage = r + gamma*V(s') - V(s)
